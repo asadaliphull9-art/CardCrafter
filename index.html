@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #dbeafe, #ede9fe, #fce7f3);
+    min-height: 100vh;
+    padding: 30px;
+}
+
+.user-form {
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 40px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+.user-form h2 {
+    text-align: center;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.users {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.user-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #dbeafe;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+}
+
+.user-card:hover {
+    transform: scale(1.05);
+}
+
+.user-image {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #bfdbfe;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    margin-bottom: 15px;
+}
+
+.user-name {
+    font-size: 24px;
+    color: #2563eb;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.user-role {
+    font-size: 18px;
+    color: #7c3aed;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.user-bio {
+    color: #555;
+    line-height: 1.5;
+    font-size: 15px;
+}
+    </style>
+</head>
+<body>
+    <form class="user-form" autocomplete="off">
+        <h2>Add User</h2>
+
+        <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="role">Role</label>
+            <input type="text" id="role" required>
+        </div>
+
+        <div class="form-group">
+            <label for="bio">Bio</label>
+            <textarea id="bio" rows="3" required></textarea>
+        </div>
+
+        <div class="form-group">
+            <label for="photo">Photo URL</label>
+            <input type="url" id="photo" required>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <div class="users">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
